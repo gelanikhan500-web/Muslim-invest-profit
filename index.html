@@ -1,0 +1,944 @@
+<!-- meta tags and other links -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> MUSLIM Profit - Home</title>
+    <meta name="title" Content="Muslim Profit - Home">
+
+    <meta name="description" content="Muslim Profit International Earning Project 2026">
+    <meta name="keywords" content="online Earning">
+    <link rel="shortcut icon" href="https://muslimprofit.site/assets/images/logoIcon/favicon.png" type="image/x-icon">
+
+    
+    <link rel="apple-touch-icon" href="https://muslimprofit.site/assets/images/logoIcon/logo.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="apple-mobile-web-app-title" content="Muslim Profit - Home">
+    
+    <meta itemprop="name" content="muslim Profit - Home">
+    <meta itemprop="description" content="Muslim Profit International Earning Project 2026">
+    <meta itemprop="image" content="https://barkatprofit.site/assets/images/seo/69beec795dca91774120057.png">
+    
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Muslim Profit">
+    <meta property="og:description" content="Muslim Profit International Earning Project 2026">
+    <meta property="og:image" content="https://barkatprofit.site/assets/images/seo/69beec795dca91774120057.png"/>
+    <meta property="og:image:type" content="png"/>
+    <meta property="og:image:width" content="1180" />
+    <meta property="og:image:height" content="600" />
+    <meta property="og:url" content="https://barkatprofit.site">
+    
+    <meta name="twitter:card" content="summary_large_image">
+ 
+  
+    
+
+</head>
+
+<body>
+    
+    <link rel="stylesheet" href="https://barkatprofit.site/core/css2/framework7.ios.min.css">
+    <link rel="stylesheet" href="https://barkatprofit.site/core/css2/app.css">
+    <link rel="stylesheet" href="https://barkatprofit.site/core/css2/iconfont.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow-y: auto !important;
+            overflow-x: hidden;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #a855f7, #ec489a, #c084fc);
+            background-attachment: fixed;
+            min-height: 100vh;
+            overflow-y: auto !important;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        select {
+            background-color: #ffffff;
+            border: 1px solid #cccccc;
+            border-radius: 4px;
+            padding: 5px;
+            font-size: 14px;
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            z-index: 100;
+        }
+
+        .z-mask {
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            position: fixed;
+            left: 0;
+            top: 0;
+            z-index: 99999;
+            display: none;
+        }
+
+        .notice {
+            position: absolute;
+            left: 5%;
+            top: 5%;
+            width: 82%;
+            min-height: 20rem;
+            padding: 1rem 4%;
+            background-color: #fff;
+            border-radius: 8px;
+        }
+
+        .notice-txt {
+            width: 100%;
+            word-wrap: break-word;
+            word-break: normal;
+        }
+
+        .notice-txt p {
+            width: 100%;
+            line-height: 1.2rem;
+            font-size: 14px;
+            color: #333;
+            margin-top: 5px;
+        }
+
+        .notice-tit {
+            width: 100%;
+            text-align: center;
+            font-size: 1.2rem;
+            margin-top: 0.6rem;
+            color: #333;
+            font-weight: 600;
+        }
+
+        .notice-btn {
+            width: 80%;
+            margin: 2rem auto 0;
+            height: 2.6rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            color: #fff;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #a855f7, #ec489a);
+            cursor: pointer;
+        }
+
+        /* Login Logo Section */
+        .login_logo {
+            text-align: center;
+            padding: 40px 0 20px;
+        }
+
+        .login_logo img {
+            max-width: 150px;
+            height: auto;
+        }
+
+        /* Login Form Section */
+        .login_form {
+            width: 90%;
+            max-width: 400px;
+            margin: 0 auto 40px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 30px 25px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+            backdrop-filter: blur(10px);
+        }
+
+        .input-container {
+            margin-bottom: 20px;
+        }
+
+        .input-control {
+            position: relative;
+            display: flex;
+            align-items: center;
+            border: 2px solid #ec489a;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            background: white;
+        }
+
+        .input-control:focus-within {
+            border-color: #a855f7;
+            box-shadow: 0 0 0 3px rgba(236, 72, 153, 0.2);
+        }
+
+        .input-control i {
+            position: absolute;
+            left: 15px;
+            font-size: 18px;
+            color: #ec489a;
+            z-index: 1;
+        }
+
+        .inputfield {
+            width: 100%;
+            padding: 14px 15px 14px 45px;
+            border: none;
+            border-radius: 12px;
+            font-size: 14px;
+            outline: none;
+            background: transparent;
+        }
+
+        .inputfield:focus {
+            outline: none;
+        }
+
+        .inputfield::placeholder {
+            color: #ec489a;
+            opacity: 0.6;
+        }
+
+        .loginfield {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 15px 0;
+            color: #ec489a;
+        }
+
+        .loginfield a {
+            color: #ec489a;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .loginfield a:hover {
+            color: #a855f7;
+            text-decoration: underline;
+        }
+
+        .loginfield input[type="checkbox"] {
+            margin-right: 8px;
+            accent-color: #ec489a;
+            width: 16px;
+            height: 16px;
+            cursor: pointer;
+        }
+
+        .loginfield label {
+            cursor: pointer;
+            font-size: 14px;
+            color: #ec489a;
+        }
+
+        .center {
+            text-align: center;
+        }
+
+        .space-20 {
+            height: 20px;
+        }
+
+        .btn_submit_my {
+            width: 100%;
+            padding: 14px;
+            background: linear-gradient(135deg, #a855f7, #ec489a);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn_submit_my:hover {
+            background: linear-gradient(135deg, #c084fc, #f472b6);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(236, 72, 153, 0.4);
+        }
+
+        .btn_submit_my:disabled {
+            opacity: 0.7;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .login_laa {
+            display: block;
+            text-align: center;
+            margin-top: 20px;
+            padding: 12px 20px;
+            background: linear-gradient(135deg, #ec489a, #a855f7);
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+
+        .login_laa:hover {
+            background: linear-gradient(135deg, #f472b6, #c084fc);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(236, 72, 153, 0.4);
+            color: white;
+            text-decoration: none;
+        }
+
+        .login_la {
+            display: inline-block;
+        }
+
+        /* Background Animation - Purple and Pink theme */
+        .background {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -2;
+            overflow: hidden;
+            pointer-events: none;
+        }
+
+        .background span {
+            width: 20vmin;
+            height: 20vmin;
+            border-radius: 20vmin;
+            backface-visibility: hidden;
+            position: absolute;
+            animation-name: move;
+            animation-duration: 6s;
+            animation-timing-function: linear;
+            animation-iteration-count: infinite;
+            pointer-events: none;
+        }
+        
+        /* Purple and Pink gradient bubbles */
+        .background span:nth-child(1) {
+            color: #a855f7;
+            top: 44%;
+            left: 97%;
+            animation-duration: 15s;
+            animation-delay: -13.8s;
+            transform-origin: 11vw -22vh;
+            box-shadow: 40vmin 0 10.12735945vmin currentColor;
+        }
+        .background span:nth-child(2) {
+            color: #ec489a;
+            top: 93%;
+            left: 8%;
+            animation-duration: 13.8s;
+            animation-delay: -10.9s;
+            transform-origin: 10vw 23vh;
+            box-shadow: 40vmin 0 12.7346672971vmin currentColor;
+        }
+        .background span:nth-child(3) {
+            color: #c084fc;
+            top: 14%;
+            left: 41%;
+            animation-duration: 15.9s;
+            animation-delay: -6.7s;
+            transform-origin: -9vw -24vh;
+            box-shadow: -40vmin 0 11.4923952406vmin currentColor;
+        }
+        .background span:nth-child(4) {
+            color: #f472b6;
+            top: 52%;
+            left: 75%;
+            animation-duration: 14.3s;
+            animation-delay: -12.6s;
+            transform-origin: 16vw 25vh;
+            box-shadow: 40vmin 0 13.3657534039vmin currentColor;
+        }
+        .background span:nth-child(5) {
+            color: #a855f7;
+            top: 7%;
+            left: 5%;
+            animation-duration: 15.9s;
+            animation-delay: -10s;
+            transform-origin: 8vw 3vh;
+            box-shadow: -40vmin 0 13.3942178273vmin currentColor;
+        }
+        .background span:nth-child(6) {
+            color: #ec489a;
+            top: 35%;
+            left: 1%;
+            animation-duration: 11.6s;
+            animation-delay: -6s;
+            transform-origin: 0vw 17vh;
+            box-shadow: -40vmin 0 7.6304875279vmin currentColor;
+        }
+        .background span:nth-child(7) {
+            color: #c084fc;
+            top: 42%;
+            left: 84%;
+            animation-duration: 11s;
+            animation-delay: -6.9s;
+            transform-origin: 11vw -8vh;
+            box-shadow: 40vmin 0 13.6665321499vmin currentColor;
+        }
+        .background span:nth-child(8) {
+            color: #f472b6;
+            top: 53%;
+            left: 95%;
+            animation-duration: 15s;
+            animation-delay: -10.9s;
+            transform-origin: 25vw 15vh;
+            box-shadow: 40vmin 0 13.2849881717vmin currentColor;
+        }
+        .background span:nth-child(9) {
+            color: #a855f7;
+            top: 75%;
+            left: 67%;
+            animation-duration: 11.7s;
+            animation-delay: -13.9s;
+            transform-origin: -11vw -3vh;
+            box-shadow: 40vmin 0 7.2158804055vmin currentColor;
+        }
+        .background span:nth-child(10) {
+            color: #ec489a;
+            top: 59%;
+            left: 51%;
+            animation-duration: 12.1s;
+            animation-delay: -11.7s;
+            transform-origin: -5vw -7vh;
+            box-shadow: -40vmin 0 7.4269772253vmin currentColor;
+        }
+        .background span:nth-child(11) {
+            color: #c084fc;
+            top: 80%;
+            left: 91%;
+            animation-duration: 13.4s;
+            animation-delay: -5.9s;
+            transform-origin: 7vw -19vh;
+            box-shadow: 40vmin 0 11.2741559637vmin currentColor;
+        }
+        .background span:nth-child(12) {
+            color: #f472b6;
+            top: 68%;
+            left: 97%;
+            animation-duration: 15.8s;
+            animation-delay: -8.2s;
+            transform-origin: 24vw 3vh;
+            box-shadow: 40vmin 0 11.2552482722vmin currentColor;
+        }
+        .background span:nth-child(13) {
+            color: #a855f7;
+            top: 69%;
+            left: 46%;
+            animation-duration: 10.4s;
+            animation-delay: -11.5s;
+            transform-origin: 13vw 24vh;
+            box-shadow: -40vmin 0 6.2939412125vmin currentColor;
+        }
+        .background span:nth-child(14) {
+            color: #ec489a;
+            top: 98%;
+            left: 63%;
+            animation-duration: 14.2s;
+            animation-delay: -3s;
+            transform-origin: -13vw -15vh;
+            box-shadow: -40vmin 0 10.5039271244vmin currentColor;
+        }
+        .background span:nth-child(15) {
+            color: #c084fc;
+            top: 12%;
+            left: 20%;
+            animation-duration: 14s;
+            animation-delay: -6.8s;
+            transform-origin: 7vw 20vh;
+            box-shadow: 40vmin 0 10.924056322vmin currentColor;
+        }
+        .background span:nth-child(16) {
+            color: #f472b6;
+            top: 29%;
+            left: 20%;
+            animation-duration: 11s;
+            animation-delay: -14.4s;
+            transform-origin: -20vw 4vh;
+            box-shadow: -40vmin 0 13.3859956789vmin currentColor;
+        }
+        .background span:nth-child(17) {
+            color: #a855f7;
+            top: 88%;
+            left: 87%;
+            animation-duration: 10.7s;
+            animation-delay: -3.7s;
+            transform-origin: -11vw 12vh;
+            box-shadow: 40vmin 0 14.8726292689vmin currentColor;
+        }
+        .background span:nth-child(18) {
+            color: #ec489a;
+            top: 57%;
+            left: 35%;
+            animation-duration: 10.1s;
+            animation-delay: -13.6s;
+            transform-origin: -19vw -1vh;
+            box-shadow: 40vmin 0 8.5771411832vmin currentColor;
+        }
+        .background span:nth-child(19) {
+            color: #c084fc;
+            top: 11%;
+            left: 37%;
+            animation-duration: 11.5s;
+            animation-delay: -10.1s;
+            transform-origin: -20vw 22vh;
+            box-shadow: 40vmin 0 8.1729042124vmin currentColor;
+        }
+        .background span:nth-child(20) {
+            color: #f472b6;
+            top: 53%;
+            left: 60%;
+            animation-duration: 12.3s;
+            animation-delay: -11.3s;
+            transform-origin: 10vw -1vh;
+            box-shadow: 40vmin 0 13.5347652223vmin currentColor;
+        }
+
+        @keyframes move {
+            100% {
+                transform: translate3d(0, 0, 1px) rotate(360deg);
+            }
+        }
+
+        /* Spinner animation */
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .fa-spinner {
+            animation: spin 1s linear infinite;
+        }
+
+        /* Main content wrapper for scrolling */
+        .main-content {
+            position: relative;
+            z-index: 1;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 20px 0;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .login_form {
+                width: 85%;
+                padding: 25px 20px;
+                margin: 0 auto 30px;
+            }
+            
+            .login_logo img {
+                max-width: 120px;
+            }
+            
+            .login_logo {
+                padding: 30px 0 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="background">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<div class="main-content">
+    <div class="login_logo">
+        <img src="https://barkatprofit.site/assets/images/logoIcon/logo_2.png"/>
+    </div>
+
+    <div class="login_form">
+        <form action="https://barkatprofit.site/user/login" method="post" id="loginForm">
+            <input type="hidden" name="_token" value="EAhF7KcIkOZkyAn6S9nUPtouUpx3kEq8root66j0">            <div class="input-container">
+                <div class="input-control">
+                    <i class="fas fa-user"></i>
+                    <input class="inputfield" type="text" name="username" placeholder="Username / Mobile Number" required>
+                </div>
+            </div>
+            <div class="input-container">
+                <div class="input-control">
+                    <i class="fas fa-lock"></i>
+                    <input class="inputfield" type="password" name="password" placeholder="Password" required>
+                </div>
+            </div>
+            <div class="loginfield" style="padding-top: 10px">
+                <div style="display: inline-block;">
+                    <input type="checkbox" id="remember_password" name="remember">
+                    <label for="remember_password" style="color: #ec489a; cursor: pointer;">Remember Password</label>
+                </div>
+                <a style="float: right; display: block" href="https://barkatprofit.site/user/password/reset">
+                    Forgot Password?
+                </a>
+            </div>
+            <div class="center">
+                <div class="space-20"></div>
+                <button type="submit" class="btn_submit_my login_la" id="loginBtn">Login</button>
+            </div>
+
+            <a href="https://barkatprofit.site/user/register" class="login_laa" style="margin-top: 1rem;">Register</a>
+        </form>
+    </div>
+</div>
+
+<div class="z-mask" style="display: none;"></div>
+
+<script type="text/javascript" src="https://barkatprofit.site/core/css2/jquery-1.11.3.min.js"></script>
+<script type="text/javascript" src="https://barkatprofit.site/core/css2/layer.js"></script>
+<script>
+    $(document).ready(function() {
+        // Enable scrolling
+        $('html, body').css({
+            'overflow-y': 'auto',
+            'height': 'auto',
+            'position': 'relative'
+        });
+        
+        // Prevent form resubmission on page refresh
+        if (window.history.replaceState) {
+            window.history.replaceState(null, null, window.location.href);
+        }
+        
+        // Handle form submission
+        $('#loginForm').on('submit', function() {
+            var $btn = $('#loginBtn');
+            $btn.prop('disabled', true);
+            $btn.html('<i class="fas fa-spinner fa-spin"></i> Logging in...');
+        });
+        
+        // If there are validation errors, re-enable the button
+            });
+</script>
+
+</body>
+</html>
+                    
+                    
+                    
+                    
+
+        
+    <script src="https://barkatprofit.site/assets/global/js/jquery-3.6.0.min.js"></script>
+    <script src="https://barkatprofit.site/assets/global/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Pluglin Link -->
+    <script src="https://barkatprofit.site/assets/templates/invester/js/lib/slick.min.js"></script>
+    <script src="https://barkatprofit.site/assets/templates/invester/js/lib/magnific-popup.min.js"></script>
+    <script src="https://barkatprofit.site/assets/templates/invester/js/lib/apexcharts.min.js"></script>
+
+    
+    <!-- Main js -->
+    <script src="https://barkatprofit.site/assets/templates/invester/js/main.js"></script>
+
+    
+    
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://barkatprofit.site/assets/global/css/iziToast.min.css" rel="stylesheet">
+    <link href="https://barkatprofit.site/assets/global/css/iziToast_custom.css" rel="stylesheet">
+    <script src="https://barkatprofit.site/assets/global/js/iziToast.min.js"></script>
+    <style>
+        @charset "utf-8";
+
+        /* Core Notification Animations */
+        @keyframes go1268368563 { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+        @keyframes go1310225428 { from { transform: scale(0) rotate(45deg); opacity: 0; } to { transform: scale(1) rotate(45deg); opacity: 1; } }
+        @keyframes go651618207 { 0% { height: 0; width: 0; opacity: 0; } 40% { height: 0; width: 6px; opacity: 1; } 100% { opacity: 1; height: 10px; } }
+        @keyframes go2264125279 { from { transform: scale(0) rotate(45deg); opacity: 0; } to { transform: scale(1) rotate(45deg); opacity: 1; } }
+        @keyframes go3020080000 { from { transform: scale(0); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+        @keyframes go463499852 { from { transform: scale(0) rotate(90deg); opacity: 0; } to { transform: scale(1) rotate(90deg); opacity: 1; } }
+        @keyframes go3223188581 { 0% { transform: translate3d(0, -200%, 0) scale(0.6); opacity: 0.5; } 100% { transform: translate3d(0, 0, 0) scale(1); opacity: 1; } }
+        @keyframes go502128938 { 0% { transform: translate3d(0, 0, 0) scale(1); opacity: 1; } 100% { transform: translate3d(0, -150%, 0) scale(0.6); opacity: 0; } }
+
+        /* Container Styles */
+        .go4109123758 {
+            z-index: 20000 !important;
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            pointer-events: none;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+        }
+
+        /* Individual Notification Styles */
+        .go2072408551 {
+            display: flex;
+            align-items: center;
+            background: #fff;
+            color: #363636;
+            line-height: 1.3;
+            will-change: transform;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1), 0 3px 3px rgba(0, 0, 0, 0.05);
+            max-width: 350px;
+            pointer-events: auto;
+            padding: 8px 12px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            animation: go3223188581 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+        }
+
+        .go685806154 {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-width: 20px;
+            min-height: 20px;
+            flex-shrink: 0;
+        }
+
+        .go1858758034 {
+            width: 12px;
+            height: 12px;
+            border: 2px solid #e0e0e0;
+            border-radius: 100%;
+            border-right-color: #616161;
+            animation: go1268368563 1s linear infinite;
+        }
+
+        .go3958317564 {
+            margin: 4px 10px;
+            flex: 1 1 auto;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            font-size: 14px;
+            font-weight: 500;
+            line-height: 1.4;
+        }
+
+        .go1579819456 {
+            position: absolute;
+        }
+
+        /* Success Icon */
+        .go2344853693 {
+            width: 20px;
+            height: 20px;
+            border-radius: 10px;
+            background: #61d345;
+            transform: rotate(45deg);
+            animation: go1310225428 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards 100ms;
+            opacity: 0;
+        }
+
+        .go2344853693:after {
+            content: "";
+            position: absolute;
+            border-right: 2px solid #fff;
+            border-bottom: 2px solid #fff;
+            bottom: 6px;
+            left: 6px;
+            height: 10px;
+            width: 6px;
+            animation: go651618207 0.2s ease-out forwards 200ms;
+            opacity: 0;
+        }
+
+        /* Error Icon */
+        .go2534082608 {
+            width: 20px;
+            height: 20px;
+            border-radius: 10px;
+            background: #ff4b4b;
+            transform: rotate(45deg);
+            animation: go2264125279 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards 100ms;
+            opacity: 0;
+        }
+
+        .go2534082608:after, .go2534082608:before {
+            content: "";
+            position: absolute;
+            background: #fff;
+            bottom: 9px;
+            left: 4px;
+            height: 2px;
+            width: 12px;
+            border-radius: 3px;
+            animation: go3020080000 0.15s ease-out forwards 150ms;
+            opacity: 0;
+        }
+
+        .go2534082608:before {
+            transform: rotate(90deg);
+            animation: go463499852 0.15s ease-out forwards 180ms;
+        }
+
+        /* Responsive - on small screens allow wrapping */
+        @media (max-width: 480px) {
+            .go3958317564 {
+                white-space: normal;
+                word-break: break-word;
+            }
+            .go2072408551 {
+                max-width: 280px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<script>
+    "use strict";
+    
+    const colors = {
+        success: '#28c76f',
+        error: '#eb2222',
+        warning: '#ff9f43',
+        info: '#1e9ff2',
+    };
+
+    const icons = {
+        success: 'fas fa-check-circle',
+        error: 'fas fa-times-circle',
+        warning: 'fas fa-exclamation-triangle',
+        info: 'fas fa-exclamation-circle',
+    };
+
+    const notifications = [];
+    const errors = [];
+
+    // Create container if it doesn't exist
+    let container = document.querySelector('.go4109123758');
+    if (!container) {
+        container = document.createElement('div');
+        container.className = 'go4109123758';
+        document.body.appendChild(container);
+    }
+
+    const triggerCustomNotification = (status, message) => {
+        const toast = document.createElement('div');
+        toast.className = 'go2072408551';
+        
+        const isError = status === 'error';
+        
+        toast.innerHTML = `
+            <div class="go685806154">
+                <div class="go1858758034"></div>
+                <div class="go1579819456">
+                    <div class="${isError ? 'go2534082608' : 'go2344853693'}"></div>
+                </div>
+            </div>
+            <div role="status" aria-live="polite" class="go3958317564">${message}</div>
+        `;
+        
+        container.appendChild(toast);
+
+        // Auto-remove with exit animation after 4 seconds
+        setTimeout(() => {
+            toast.style.animation = 'go502128938 0.4s ease-in forwards';
+            setTimeout(() => {
+                toast.remove();
+                if (container.childNodes.length === 0) {
+                    container.remove();
+                }
+            }, 400);
+        }, 4000);
+    };
+
+    if (notifications.length) {
+        notifications.forEach(element => triggerCustomNotification(element[0], element[1]));
+    }
+
+    if (errors.length) {
+        errors.forEach(error => triggerCustomNotification('error', error));
+    }
+
+    function notify(status, message) {
+        if (typeof message == 'string') {
+            triggerCustomNotification(status, message);
+        } else {
+            message.forEach(val => triggerCustomNotification(status, val));
+        }
+    }
+</script>
+
+<div style="position: fixed; z-index: 9999; top: 16px; right: 16px; pointer-events: none;"></div>
+
+</body>
+</html>
+    <script>
+        $(".langSel").on("change", function() {
+            window.location.href = "https://barkatprofit.site/change/" + $(this).val();
+        });
+
+        Array.from(document.querySelectorAll('table')).forEach(table => {
+            let heading = table.querySelectorAll('thead tr th');
+            Array.from(table.querySelectorAll('tbody tr')).forEach((row) => {
+                Array.from(row.querySelectorAll('td')).forEach((colum, i) => {
+                    colum.setAttribute('data-label', heading[i].innerText)
+                });
+            });
+        });
+
+        $.each($('input, select, textarea'), function(i, element) {
+            var elementType = $(element);
+            if (elementType.attr('type') != 'checkbox') {
+                if (element.hasAttribute('required')) {
+                    $(element).closest('.form-group').find('label').addClass('required');
+                }
+            }
+        });
+
+        var inputElements = $('[type=text],[type=password],[type=email],[type=number],select,textarea');
+        $.each(inputElements, function(index, element) {
+            element = $(element);
+            element.closest('.form-group').find('label').attr('for', element.attr('name'));
+            element.attr('id', element.attr('name'))
+        });
+
+        $('.policy').on('click', function() {
+            $.get('https://barkatprofit.site/cookie/accept', function(response) {
+                $('.cookies-card').addClass('d-none');
+            });
+        });
+
+
+        setTimeout(function() {
+            $('.cookies-card').removeClass('hide')
+        }, 2000);
+    </script>
+</body>
+
+</html>
